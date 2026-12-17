@@ -1,4 +1,4 @@
-"""# Leak-Free Titanic Classification Pipeline
+# Leak-Free Titanic Classification Pipeline
 
 ## What this project does
 
@@ -19,4 +19,3 @@ Open `leak-free-titanic-pipeline.ipynb` in Google Colab and choose **Runtime →
 ## Limitations
 
 This is an educational example. It uses a limited set of features, and accuracy does not describe every kind of prediction error.
-"""
